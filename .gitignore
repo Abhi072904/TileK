@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/
+*.nsys-rep
+*.sqlite
+*-results.json
+
+
+# Keep public datasets out of the repository
+*.hdf5
+*.npy
+*.part
